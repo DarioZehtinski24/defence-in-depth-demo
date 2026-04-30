@@ -1,0 +1,11 @@
+Default: deny incoming
+
+Default: allow outgoing
+
+
+
+Allowed ports:
+
+- 22/tcp (SSH)
+
+- 80/tcp (HTTP)

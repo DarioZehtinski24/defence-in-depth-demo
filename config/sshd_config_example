@@ -1,0 +1,9 @@
+# SSH Hardening Configuration
+
+
+
+PermitRootLogin no
+
+MaxAuthTries 3
+
+PasswordAuthentication yes

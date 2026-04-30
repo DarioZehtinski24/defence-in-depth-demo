@@ -1,0 +1,17 @@
+Explanation
+
+This screenshot demonstrates the interaction between multiple security layers in the system.
+
+First, the Fail2ban service detects repeated failed SSH login attempts and automatically bans the attacking IP address, as shown in the "Banned IP list".
+
+After the ban is applied, further connection attempts to the server are blocked, resulting in a "connection refused" message. This indicates that the attacker is no longer able to reach the SSH service.
+
+At the same time, the firewall (UFW) is active and allows only the necessary ports (22 for SSH and 80 for HTTP), reducing the attack surface of the system.
+
+This demonstrates the Defence in Depth principle:
+
+SSH configuration limits authentication attempts
+Fail2ban detects and blocks malicious behavior
+Firewall enforces network-level restrictions
+
+Even if one layer is bypassed, the other layers continue to protect the system.
